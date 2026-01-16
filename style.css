@@ -1,0 +1,51 @@
+/* Global styles applied to the entire page */
+body {
+    font-family: "Segoe UI", sans-serif;
+    background-color: #eef2f7;
+    margin: 0;          /* Removes default browser margin */
+    padding: 0;         /* Removes default browser padding */
+}
+
+/* Header styling */
+.header {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 30px;      /* Inner spacing (padding) */
+    margin-bottom: 30px;/* Space outside the header (margin) */
+}
+
+/* Main card container */
+.card {
+    width: 55%;
+    margin: auto;       /* Centers the card horizontally */
+    background-color: #ffffff;
+    padding: 25px;      /* Space inside the container */
+    border: 2px solid #cbd5e1; /* Border to visualize box model */
+    border-radius: 10px;
+}
+
+/* Reusable box sections */
+.box {
+    margin-bottom: 20px;    /* Space between sections */
+    padding: 15px;          /* Space inside each section */
+    border: 1px solid #94a3b8;
+    background-color: #f8fafc;
+}
+
+/* Section headings */
+.box h2 {
+    margin-top: 0;          /* Removes extra space above heading */
+    margin-bottom: 10px;
+    color: #0f172a;
+}
+
+/* List styling */
+ul {
+    padding-left: 18px;     /* Indentation for list items */
+}
+
+/* Individual list items */
+li {
+    margin-bottom: 6px;     /* Space between list items */
+}
